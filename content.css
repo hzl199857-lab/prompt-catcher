@@ -1,0 +1,32 @@
+.ipr-btn {
+  position: absolute;
+  z-index: 2147483647;
+  transform: translateX(-100%);
+  padding: 7px 13px;
+  font-size: 13px;
+  font-family: Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.2px;
+  color: #050505;
+  background: #ffe66d;
+  border: 3px solid #050505;
+  border-radius: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 4px 4px 0 #050505;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+  user-select: none;
+  pointer-events: auto;
+}
+
+.ipr-btn:hover {
+  background: #ffffff;
+  box-shadow: 6px 6px 0 #050505;
+  transform: translateX(-100%) translate(-2px, -2px);
+}
+
+.ipr-btn:active {
+  background: #ff5f64;
+  box-shadow: 2px 2px 0 #050505;
+  transform: translateX(-100%) translate(2px, 2px);
+}

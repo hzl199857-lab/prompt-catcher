@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>提示词抓取器 (Prompt Catcher) - 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="glass-card">
+    <h1>提示词抓取器</h1>
+    <p class="subtitle">配置 API 服务</p>
+
+    <label class="field-label">API 服务商</label>
+    <select id="provider">
+      <option value="custom">自定义</option>
+      <option value="https://www.vibeapi.cn/v1">VibeAPI</option>
+      <option value="https://ai.comfly.chat/v1">comfly</option>
+      <option value="https://ai.t8star.org/v1">贪玩的AI工坊</option>
+      <option value="https://api.openai.com/v1">OpenAI</option>
+      <option value="https://api.deepseek.com/v1">DeepSeek</option>
+      <option value="https://api.siliconflow.cn/v1">硅基流动 (SiliconFlow)</option>
+      <option value="https://api.moonshot.cn/v1">月之暗面 (Kimi)</option>
+      <option value="https://open.bigmodel.cn/api/paas/v4">智谱AI (GLM)</option>
+      <option value="https://api.lingyiwanwu.com/v1">零一万物 (01.AI)</option>
+      <option value="https://api.groq.com/openai/v1">Groq</option>
+      <option value="https://api.together.xyz/v1">Together AI</option>
+      <option value="https://generativelanguage.googleapis.com/v1beta/openai">Google (Gemini API)</option>
+    </select>
+
+    <label class="field-label">Base URL <span class="required">*</span></label>
+    <input type="text" id="baseUrl" placeholder="https://www.vibeapi.cn/v1">
+
+    <label class="field-label">API Key <span class="required">*</span></label>
+    <div class="input-group">
+      <input type="password" id="apiKey" placeholder="sk-...">
+      <button id="toggleKey" class="icon-btn" title="显示/隐藏" aria-label="显示或隐藏 API Key">
+        <svg class="eye-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2.1 12s3.5-6 9.9-6 9.9 6 9.9 6-3.5 6-9.9 6-9.9-6-9.9-6Z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      </button>
+    </div>
+
+    <label class="field-label">默认模型 <span class="required">*</span></label>
+    <div class="input-group">
+      <div class="model-picker" id="modelPicker">
+        <input type="text" id="modelInput" class="model-input" placeholder="手动输入模型名，或点击获取后选择">
+        <div class="model-picker-dropdown" id="modelDropdown">
+          <input type="text" class="model-search" id="modelSearch" placeholder="搜索模型...">
+          <div class="model-list" id="modelList"></div>
+        </div>
+      </div>
+      <button id="fetchModels" class="fetch-btn">获取</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div class="actions">
+      <button id="save" class="primary-btn">保存</button>
+    </div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
